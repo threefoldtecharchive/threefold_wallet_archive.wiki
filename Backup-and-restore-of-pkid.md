@@ -11,5 +11,7 @@ In case the running PKID is corrupt:
  - docker stop pkid
  - docker stop pkid_redis
  - tar xvf pkid_redis_backup.tar
+ - redis-check-aof data/appendonly.aof
+   - --fix if it is broken
  - sudo mv data/appendonly.aof /var/lib/docker/volumes/pkid-data/_data
  - docker compose up?
